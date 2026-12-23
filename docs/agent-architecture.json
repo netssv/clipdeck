@@ -1,0 +1,12 @@
+{
+  "project": "clipdeck",
+  "modules": [
+    { "path": "src/main.rs", "role": "CLI dispatch (watch, ingest, popup, toggle, list, clear)" },
+    { "path": "src/store.rs", "role": "ClipEntry & ClipStore atomic JSON persistence, dedup, pin, trim" },
+    { "path": "src/clipboard.rs", "role": "wl-paste --watch runner, stdin ingest, wl-copy helper" },
+    { "path": "src/style.rs", "role": "Matte Graphite GTK3 CSS theme" },
+    { "path": "src/popup_state.rs", "role": "Popup PID toggle, state struct, copy/close helpers" },
+    { "path": "src/popup_row.rs", "role": "ListBoxRow builder, pin/delete actions, arrow selection" },
+    { "path": "src/popup.rs", "role": "Main GTK3 popup window, search filter, keyboard shortcuts" }
+  ]
+}
